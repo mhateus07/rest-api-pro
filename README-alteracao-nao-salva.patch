@@ -1,0 +1,53 @@
+diff --git a/README.md b/README.md
+index 7d80503..043f69f 100644
+--- a/README.md
++++ b/README.md
+@@ -1,19 +1,31 @@
+- # REST API Pro
++# REST API Pro
+ 
+-API REST em **Node.js + TypeScript** com **Fastify**, **Prisma (PostgreSQL)**, **JWT Auth**, **Swagger (/docs)** e **Docker**.  
+-Projeto estruturado para produção, com rotas organizadas (controllers, middlewares, schemas) e autenticação pronta.
++API REST profissional construída com **Node.js + TypeScript**, focada em boas práticas de backend, autenticação segura e arquitetura escalável.
++
++O projeto simula um cenário real de produção, com **controle de acesso por roles (RBAC)**, **JWT**, **Prisma ORM**, **PostgreSQL**, **Docker** e **documentação via Swagger**.
++
++---
++
++## 🚀 Stack
++
++- Node.js
++- TypeScript
++- Fastify
++- Prisma ORM
++- PostgreSQL
++- JWT (Auth)
++- Swagger (OpenAPI)
++- Docker + Docker Compose
+ 
+ ---
+ 
+-## ✅ Stack
++## 🧱 Arquitetura
+ 
+-- **Node.js** + **TypeScript**
+-- **Fastify**
+-- **Prisma ORM**
+-- **PostgreSQL**
+-- **JWT** (autenticação)
+-- **Swagger** (documentação)
+-- **Docker Compose**
++- Separação clara de responsabilidades
++- Controllers, routes, middlewares e schemas isolados
++- Validação de dados com schemas
++- Autenticação e autorização desacopladas
++- Configuração de ambiente centralizada
+ 
+ ---
+ 
+@@ -34,4 +46,5 @@ src/
+ prisma/
+   schema.prisma
+   migrations/
++  seed/
+ docker-compose.yml
